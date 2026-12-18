@@ -2,11 +2,12 @@
 import csv
 from pathlib import Path
 
+from src.benchmark import save
 from src.data import load_prepared
 from src.metrics import evaluate
 from src.model import DenMune
 
-OUT = Path(__file__).resolve().parent / "results"
+OUT = Path(__file__).resolve().parents[1] / "results"
 
 
 def compare(name):
@@ -32,12 +33,5 @@ def compare(name):
 
 
 if __name__ == "__main__":
-    with (OUT / "recovery.csv").open("w", newline="") as f:
-        writer = None
-        for name in ("aggregation", "spiral", "jain", "wine", "pendigits"):
-            rows = compare(name)
-            if writer is None:
-                writer = csv.DictWriter(f, fieldnames=rows[0])
-                writer.writeheader()
-            writer.writerows(rows)
-            f.flush()
+    save("recovery", [row for name in ("aggregation", "spiral", "jain", "wine", "pendigits")
+                      for row in compare(name)])

@@ -1,0 +1,9 @@
+{
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.10.0",
+  "psutil": "7.2.2",
+  "python": "3.13.12",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 42
+}

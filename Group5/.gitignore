@@ -28,3 +28,9 @@ wandb/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+.venv-reference/
+/results/*.csv
+/data/raw/*.csv
+/data/processed/
+/wandb/
