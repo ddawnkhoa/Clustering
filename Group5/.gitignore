@@ -15,7 +15,7 @@ dist/
 # Jupyter and experiment logs
 .ipynb_checkpoints/
 wandb/
-
+.csv
 # Local configuration and secrets
 .env
 .env.*
