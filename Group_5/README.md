@@ -30,7 +30,7 @@ Nhóm báo cáo ACC, NMI, ARI và tỷ lệ nhiễu.
 
 ## Chạy thực nghiệm
 
-Từ thư mục Group5, dùng Python 3.9 trở lên trong môi trường riêng. Các lệnh dưới đây chạy cả khi chưa có CSV kết quả.
+Từ thư mục Group_5, dùng Python 3.9 trở lên trong môi trường riêng. Các lệnh dưới đây chạy cả khi chưa có CSV kết quả.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -53,7 +53,7 @@ Nhóm sẽ viết báo cáo bằng LaTeX sau. Notebook Colab và W&B chưa đư�
 
 ### Đối chiếu riêng với tác giả
 
-Chỉ chạy bước này trong môi trường riêng sau benchmark. Gói denmune không được dùng trong thuật toán của nhóm. Cài các thư viện phục vụ đối chiếu rồi chạy từ Group5.
+Chỉ chạy bước này trong môi trường riêng sau benchmark. Gói denmune không được dùng trong thuật toán của nhóm. Cài các thư viện phục vụ đối chiếu rồi chạy từ Group_5.
 
 ```sh
 python -m pip install -r requirements.txt pandas matplotlib seaborn anytree treelib
